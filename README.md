@@ -113,7 +113,6 @@ Better engineering-finance alignment
 
 ---
 
-```markdown
 ## 📌 Future Enhancements
 
 - Integrate with AWS CUR for real data input  
