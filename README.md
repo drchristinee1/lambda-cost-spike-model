@@ -1,5 +1,5 @@
 # Lambda Cost Spike Model
-
+This model translates Lambda usage patterns into financial impact — enabling engineers and FinOps teams to understand how architecture decisions affect cost behavior.
 A Python-based FinOps model that simulates AWS Lambda cost behavior under normal workloads vs. recursive (runaway) invocation spikes.
 
 ---
@@ -74,12 +74,20 @@ Cost Increase (%): 104.08%
 ```bash
 python3 recursive_lambda_cost_spike_model.py
 
-Then enter:
+You will be prompted to enter:
 
-Normal invocations
-Duration (ms)
-Memory (MB)
-Spike invocations
+Normal number of invocations
+Average duration (ms)
+Memory allocation (MB)
+Spike invocation count
+
+The model will output:
+
+Total cost
+Cost per invocation
+Cost per 1,000 invocations
+Spike impact analysis
+
 💡 Key Insight
 
 A small increase in invocation count can:
@@ -101,6 +109,16 @@ Cost driver analysis
 Unit economics modeling
 Early detection of runaway workloads
 Better engineering-finance alignment
+
+
+---
+
+```markdown
+## 📌 Future Enhancements
+
+- Integrate with AWS CUR for real data input  
+- Add visualization (cost vs invocation growth)  
+- Extend to DynamoDB and API Gateway cost models  
 👩🏽‍💻 Author
 
 Dr. Christine Oji
